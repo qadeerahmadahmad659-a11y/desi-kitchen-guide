@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://secret-project-3month.vercel.app/sitemap.xml
+Sitemap: https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/sitemap.xml
