@@ -1,0 +1,127 @@
+# Desi Kitchen Guide
+
+> Original home recipes from Pakistan, India, Italy, China, Japan, Thailand, Mexico, the Middle East and America, written in clear English for home kitchens. Recipe images are illustrations, not photographs. Calorie figures are estimates only.
+
+## Main pages
+- [Home](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/)
+- [All Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/recipes.html)
+- [Recipes by Country](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/by-country.html)
+- [Saved Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/saved-recipes.html)
+
+## Guides
+- [Spice Guide](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/spice-guide.html)
+- [Substitution Guide](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/substitution-guide.html)
+- [Kitchen Conversions](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/kitchen-conversions.html)
+
+## Country hubs
+- [Pakistani Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/pakistani-recipes.html)
+- [Indian Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/indian-recipes.html)
+- [Italian Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/italian-recipes.html)
+- [American Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/american-recipes.html)
+- [Chinese Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chinese-recipes.html)
+- [Mexican Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/mexican-recipes.html)
+- [Japanese Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/japanese-recipes.html)
+- [Thai Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/thai-recipes.html)
+- [Middle Eastern Recipes](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/middle-eastern-recipes.html)
+
+## Recipes
+- [Creamy Alfredo Pasta Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/alfredo-pasta.html): Italian pasta in a simple garlic cream sauce with parmesan, made in one pan for a family dinner.
+- [Aloo Gobi Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/aloo-gobi.html): Potato and cauliflower cooked with turmeric and cumin.
+- [Aloo Gosht Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/aloo-gosht.html): Mutton and potato curry in a simple home style gravy. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Aloo Keema Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/aloo-keema.html): Minced meat cooked with potatoes, peas and warm spices, a family favourite with roti.
+- [Aloo Matar Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/aloo-matar.html): Potatoes and peas in a light tomato gravy, an everyday vegetarian curry.
+- [Aloo Paratha Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/aloo-paratha.html): Whole wheat flatbread filled with spiced mashed potato.
+- [Anda Curry Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/anda-curry.html): Egg curry in a spiced onion tomato gravy, quick and budget friendly.
+- [Baklava Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/baklava.html): Layered baklava with nuts, butter and honey syrup, crisp and sweet.
+- [Banana Bread Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/banana-bread.html): Moist banana bread made with ripe bananas, walnuts and cinnamon.
+- [BBQ Chicken Wings Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/bbq-chicken-wings.html): Oven baked chicken wings glazed with smoky barbecue sauce.
+- [Beef Biryani Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/beef-biryani.html): Layered basmati rice with spiced beef, fried onions and mint. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Beef and Broccoli Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/beef-broccoli.html): Beef and broccoli in a garlic soy sauce, a quick stir fry for rice.
+- [Homemade Beef Burger Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/beef-burger.html): Juicy homemade beef burgers with a simple seasoned patty, toasted bun and fresh salad.
+- [Beef Burritos Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/beef-burritos.html): Beef burritos wrapped with rice, beans, cheese and salsa.
+- [Beef Kebab Rolls Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/beef-kebab-rolls.html): Spiced beef kebab rolls in flatbread with onion salad and yogurt sauce.
+- [Beef Nihari Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/beef-nihari.html): Slow cooked beef stew with ginger, green chillies and lemon.
+- [Bhindi Masala Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/bhindi-masala.html): Okra cooked with onion, tomato and dry spices.
+- [Butter Chicken Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/butter-chicken.html): Creamy butter chicken in tomato makhani sauce, best with naan.
+- [Chana Chaat Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chana-chaat.html): Tangy chickpea salad with onion, tomato and chaat masala.
+- [Chana Masala Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chana-masala.html): Chickpeas simmered in tomato onion masala with warm spices. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Chapli Kebab Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chapli-kebab.html): Flat spiced minced meat kebabs with tomato and green chilli. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Chicken Biryani Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-biryani.html): Layered rice with spiced chicken, fried onions and saffron milk.
+- [Chicken Haleem Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-haleem.html): Wheat, lentil and chicken porridge topped with fried onions.
+- [Chicken Handi Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-handi.html): Creamy chicken handi cooked with yogurt, cream and green chillies in a clay-pot style sauce.
+- [Chicken Jalfrezi Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-jalfrezi.html): Chicken jalfrezi with capsicum, onion petals and a tangy tomato sauce.
+- [Chicken Karahi Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-karahi.html): Tomato and ginger chicken cooked in a wok style karahi.
+- [Chicken Katsu Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-katsu.html): Crisp panko chicken katsu served with shredded cabbage and tonkatsu sauce.
+- [Chicken Makhani Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-makhani.html): Buttery tomato chicken with cream and kasuri methi, rich but simple at home.
+- [Chicken Mandi Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-mandi.html): Chicken mandi rice with warm spices, raisins and nuts, served family style.
+- [Chicken Chow Mein Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-noodles.html): Chicken chow mein noodles tossed with cabbage, carrot and soy sauce.
+- [Chicken Pasta Bake Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-pasta-bake.html): Baked pasta with chicken, tomato sauce and melted cheese on top.
+- [Chicken Pulao Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-pulao.html): Fragrant one pot chicken rice with whole spices and yogurt. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Chicken Qorma Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-qorma.html): Mild creamy chicken curry with fried onion paste.
+- [Chicken Ramen Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-ramen.html): Chicken ramen with seasoned broth, noodles, egg and spring onions.
+- [Chicken Sandwich Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-sandwich.html): Shredded chicken sandwich with cabbage and black pepper.
+- [Chicken Shashlik Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-shashlik.html): Chicken shashlik with capsicum and onion in a sweet tangy sauce, served with rice.
+- [Chicken Shawarma Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-shawarma.html): Chicken shawarma wraps with garlic sauce, pickles and fries in flatbread.
+- [Chicken Soup Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-soup.html): Light chicken and vegetable soup with black pepper.
+- [Chicken Tacos Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-tacos.html): Chicken tacos with spiced chicken, salsa, lettuce and lime in soft tortillas.
+- [Chicken Tikka Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-tikka.html): Marinated chicken pieces grilled until lightly charred.
+- [Chicken White Karahi Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chicken-white-karahi.html): White karahi with yogurt, cream, black pepper and ginger, without tomato.
+- [Chocolate Chip Cookies Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chocolate-chip-cookies.html): Soft centre chocolate chip cookies with crisp edges, baked in batches.
+- [Chole Masala Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/chole-masala.html): Chickpeas in a dark spiced gravy with tea-leaf colour and amchur tang.
+- [Churros Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/churros.html): Crisp churros rolled in cinnamon sugar, served with chocolate sauce.
+- [Coleslaw Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/coleslaw.html): Crunchy cabbage coleslaw with a light creamy dressing for burgers and barbecue.
+- [Cornbread Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/cornbread.html): Golden cornbread baked in a pan, served warm with butter and honey.
+- [Daal Fry Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/daal-fry.html): Yellow lentils finished with a garlic and red chilli tarka, a simple everyday dal.
+- [Daal Mash Fry Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/daal-mash-fry.html): White urad dal finished with garlic and red chilli tarka.
+- [Dal Chawal Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/dal-chawal.html): Comforting lentils served with plain boiled rice and salad.
+- [Dal Makhani Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/dal-makhani.html): Slow cooked black lentils with butter and cream, rich and comforting.
+- [Egg Fried Rice Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/egg-fried-rice.html): Quick rice tossed with egg, peas, carrots and spring onion.
+- [Falafel Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/falafel.html): Crisp falafel from soaked chickpeas with herbs, served in pita with tahini.
+- [Fattoush Salad Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/fattoush-salad.html): Fattoush salad with crisp pita, cucumber, tomato and sumac lemon dressing.
+- [Crispy Fried Chicken Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/fried-chicken.html): Crispy seasoned fried chicken with a crunchy coating, cooked safely through.
+- [Fruit Chaat Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/fruit-chaat.html): Fresh mixed fruit with lemon and a pinch of chaat masala.
+- [Gajar Halwa Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/gajar-halwa.html): Slow cooked carrot halwa with milk, ghee and nuts. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Guacamole Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/guacamole.html): Fresh guacamole with avocado, lime, onion, tomato and coriander.
+- [Halwa Puri Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/halwa-puri.html): Semolina halwa served with puffed fried bread.
+- [Hot and Sour Soup Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/hot-and-sour-soup.html): Hot and sour soup with mushrooms, tofu, egg ribbons and vinegar.
+- [Hummus Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/hummus.html): Smooth hummus blended with tahini, lemon and garlic, topped with olive oil.
+- [Kheer Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/kheer.html): Rice pudding with milk, cardamom and crushed nuts.
+- [Kung Pao Chicken Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/kung-pao-chicken.html): Kung pao chicken with peanuts, dried chillies and Sichuan pepper.
+- [Beef Lasagna Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/lasagna.html): Layered beef lasagna with tomato meat sauce, white sauce and cheese.
+- [Mac and Cheese Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/mac-and-cheese.html): Creamy baked mac and cheese with a golden cheddar top.
+- [Mango Sticky Rice Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/mango-sticky-rice.html): Sweet coconut sticky rice served with ripe mango and sesame seeds.
+- [Margherita Pizza Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/margherita-pizza.html): Homemade margherita pizza with tomato sauce, mozzarella and basil.
+- [Masala Chai Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/masala-chai.html): Milk tea brewed with cardamom, ginger and cinnamon.
+- [Masala Dosa Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/masala-dosa.html): Crisp dosa filled with spiced potato, served with coconut chutney.
+- [Mexican Rice Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/mexican-rice.html): Tomato Mexican rice with peas, corn and cumin, a colourful side dish.
+- [Minestrone Soup Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/minestrone-soup.html): Vegetable and bean minestrone soup with small pasta, hearty and simple.
+- [Mint Lemonade Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/mint-lemonade.html): Fresh mint lemonade with lemon juice and a light sugar syrup, a simple chilled drink for hot days.
+- [Mint Raita Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/mint-raita.html): Cool yogurt raita with mint, cucumber and roasted cumin. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Miso Soup Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/miso-soup.html): Simple miso soup with tofu, seaweed and spring onions.
+- [Mutton Korma Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/mutton-korma.html): Rich yogurt based mutton curry for special meals.
+- [Mutton Pulao Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/mutton-pulao.html): Fragrant mutton pulao with whole spices, browned onions and tender meat layered with rice.
+- [Pad Thai Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/pad-thai.html): Pad thai rice noodles with egg, peanuts, bean sprouts and tamarind sauce.
+- [Palak Paneer Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/palak-paneer.html): Spinach curry with soft paneer cubes and garlic.
+- [Easy Pancakes Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/pancakes.html): Soft fluffy pancakes for breakfast, made from a simple batter and served with honey or fruit.
+- [Paneer Butter Masala Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/paneer-butter-masala.html): Paneer cubes in a creamy tomato butter sauce with kasuri methi.
+- [Pesto Pasta Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/pesto-pasta.html): Pasta tossed in fresh basil pesto with pine nuts and parmesan.
+- [Cheese Quesadilla Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/quesadilla.html): Cheese quesadilla with capsicum and onion, crisp outside and melted inside.
+- [Rajma Curry Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/rajma-curry.html): Kidney beans simmered in onion tomato gravy, served with rice.
+- [Mushroom Risotto Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/risotto.html): Creamy mushroom risotto stirred slowly with stock and parmesan.
+- [Roghni Naan Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/roghni-naan.html): Soft sesame naan baked hot for curries and kebabs. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Mixed Sabzi Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/sabzi-mix.html): Mixed vegetables cooked desi style with tomato, ginger and green chilli.
+- [Samosa Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/samosa.html): Crisp pastry filled with spiced potato and peas. This guide uses clear home ingredients, simple steps and serving ideas so a beginner can cook with confidence.
+- [Seekh Kebab Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/seekh-kebab.html): Minced meat kebabs with green chilli and coriander.
+- [Spaghetti Tomato Pasta Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/spaghetti-tomato.html): Spaghetti in a simple garlic tomato basil sauce, ready in twenty minutes.
+- [Vegetable Spring Rolls Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/spring-rolls.html): Crisp vegetable spring rolls with cabbage, carrot and glass noodles.
+- [Sweet Lassi Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/sweet-lassi.html): Thick creamy sweet lassi blended with yogurt, milk and a little cardamom, served chilled.
+- [Sweet and Sour Chicken Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/sweet-sour-chicken.html): Sweet and sour chicken with peppers, pineapple and a glossy sauce.
+- [Teriyaki Chicken Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/teriyaki-chicken.html): Glazed teriyaki chicken with soy, honey and ginger, served with rice.
+- [Thai Basil Chicken Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/thai-basil-chicken.html): Thai basil chicken stir fry with chillies and garlic, served over rice with a fried egg.
+- [Thai Green Curry Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/thai-green-curry.html): Thai green curry with chicken, coconut milk, basil and lime.
+- [Tom Yum Soup Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/tom-yum-soup.html): Hot and sour tom yum soup with prawns or chicken, lemongrass and lime.
+- [Vegetable Biryani Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/vegetable-biryani.html): Layered vegetable biryani with saffron milk, fried onions and mint.
+- [Vegetable Dumplings Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/vegetable-dumplings.html): Pan fried vegetable dumplings with cabbage, carrot and ginger filling.
+- [Vegetable Pakora Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/vegetable-pakora.html): Crisp gram flour fritters with onion and potato.
+- [Vegetable Pulao Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/vegetable-pulao.html): Fragrant rice cooked with mixed vegetables and whole spices.
+- [Vegetable Sushi Rolls Recipe](https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/vegetable-sushi-rolls.html): Vegetable sushi rolls with seasoned rice, cucumber, carrot and avocado.
