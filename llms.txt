@@ -1,6 +1,6 @@
 # Desi Kitchen Guide
 
-Original home recipes from Pakistan and around the world, written in clear English. Recipe images are illustrations, not photographs. No fake ratings.
+Original home recipes from Pakistan and around the world, written in clear English. Recipe photos are real food photos from Pexels; see the image credits page. No fake ratings.
 
 ## Main Pages
 - About: https://qadeerahmadahmad659-a11y.github.io/desi-kitchen-guide/about.html
