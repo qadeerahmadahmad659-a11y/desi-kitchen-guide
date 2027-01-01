@@ -90,7 +90,7 @@ footer a:hover{color:#ffb26b}
 
 
 
-<h2>Serving ideas</h2><p>Serve terms with the accompaniment that suits its richness. A dry or spicy preparation pairs well with raita, salad, lemon wedges and plain rice or roti. A gravy guide is satisfying with naan, boiled rice or a simple dal. For a family meal, add a fresh cucumber and onion salad, a small bowl of yogurt and seasonal fruit after eating. For guests, garnish with coriander, ginger strips, green chilli or fried onions, but keep the garnish edible and light. Warm the serving guide in winter so the food stays hot at the table. Leftovers should be cooled quickly, refrigerated in a clean covered container and reheated until steaming.</p>
+
 
 
 
@@ -127,7 +127,7 @@ footer a:hover{color:#ffb26b}
  if(q&&res&&window.DKG_INDEX){function run(term){term=(term||'').toLowerCase().trim();
    if(!term){res.innerHTML='';return}
    var hits=window.DKG_INDEX.filter(function(x){return x.t.toLowerCase().indexOf(term)>-1});
-   res.innerHTML=hits.length?'<h2>Search results</h2><div class="grid">'+hits.map(function(x){return '<div class="card"><h3><a href="'+x.u+'">'+x.t+'</a></h3></div>'}).join('')+'</div>':'<p>No recipe found for that search. Try biryani, pasta or cake.</p>';}
+   res.innerHTML=hits.length?'<h2>Using our recipes</h2><p>Recipes on Desi Kitchen Guide are general home cooking information, written for home kitchens with common ingredients. You are welcome to cook them at home and share a link to the recipe page. Please do not copy whole recipes or photos onto another website without permission.</p><h2>Food safety</h2><p>Check every ingredient for allergies before cooking, and cook food thoroughly before serving, especially meat, poultry and eggs. Cooking times are guides; stoves and ovens vary, so use the visual cues in each recipe and your own judgement.</p><h2>Accuracy</h2><p>We check quantities for internal consistency before publication, but mistakes can happen. If a quantity or step looks wrong, tell us through the <a href="contact.html">contact page</a> and we will correct the page. We do not publish star ratings, reviews or credentials that we cannot verify.</p><h2>Images</h2><p>Recipe photos are real food photographs from Pexels and are credited on the image credits page. Most show the exact dish; where an exact photo was not available yet, a similar dish from the same category is shown until it can be replaced.</p><h2>Search results</h2><div class="grid">'+hits.map(function(x){return '<div class="card"><h3><a href="'+x.u+'">'+x.t+'</a></h3></div>'}).join('')+'</div>':'<p>No recipe found for that search. Try biryani, pasta or cake.</p>';}
   q.addEventListener('input',function(){run(q.value)});
   var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run(p)}}
 })();

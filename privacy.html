@@ -90,7 +90,7 @@ footer a:hover{color:#ffb26b}
 
 
 
-<h2>Serving ideas</h2><p>Serve privacy policy with the accompaniment that suits its richness. A dry or spicy preparation pairs well with raita, salad, lemon wedges and plain rice or roti. A gravy guide is satisfying with naan, boiled rice or a simple dal. For a family meal, add a fresh cucumber and onion salad, a small bowl of yogurt and seasonal fruit after eating. For guests, garnish with coriander, ginger strips, green chilli or fried onions, but keep the garnish edible and light. Warm the serving guide in winter so the food stays hot at the table. Leftovers should be cooled quickly, refrigerated in a clean covered container and reheated until steaming.</p>
+
 
 
 
@@ -127,7 +127,7 @@ footer a:hover{color:#ffb26b}
  if(q&&res&&window.DKG_INDEX){function run(term){term=(term||'').toLowerCase().trim();
    if(!term){res.innerHTML='';return}
    var hits=window.DKG_INDEX.filter(function(x){return x.t.toLowerCase().indexOf(term)>-1});
-   res.innerHTML=hits.length?'<h2>Search results</h2><div class="grid">'+hits.map(function(x){return '<div class="card"><h3><a href="'+x.u+'">'+x.t+'</a></h3></div>'}).join('')+'</div>':'<p>No recipe found for that search. Try biryani, pasta or cake.</p>';}
+   res.innerHTML=hits.length?'<h2>What information we collect</h2><p>Desi Kitchen Guide is a recipe website. You can read every recipe without creating an account, and we do not ask you for your name, email address or payment details to use the site.</p><h2>Cookies and analytics</h2><p>This website may use cookies for basic analytics and, after approval, advertising. Analytics cookies help us understand which recipes visitors read so we can improve them. Advertising cookies, if enabled later, may be used by ad partners to show relevant ads. You can control or delete cookies at any time in your browser settings; the recipes will still work.</p><h2>Personal information</h2><p>We do not sell personal information. If you contact us about a recipe correction, we use your message only to reply and to fix the page.</p><h2>External links</h2><p>Some pages link to external websites, for example image credits. We are not responsible for the privacy practices of those websites, so please read their policies when you visit them.</p><h2>Changes to this policy</h2><p>If this policy changes, the updated version will be published on this page.</p><h2>Search results</h2><div class="grid">'+hits.map(function(x){return '<div class="card"><h3><a href="'+x.u+'">'+x.t+'</a></h3></div>'}).join('')+'</div>':'<p>No recipe found for that search. Try biryani, pasta or cake.</p>';}
   q.addEventListener('input',function(){run(q.value)});
   var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run(p)}}
 })();
